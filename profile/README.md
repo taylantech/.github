@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://taylantech.dev.br">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-      <img src="assets/banner-light.png" alt="TAYLAN TECH — Engenharia de Software e Soluções Digitais" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+      <img src="./assets/banner-light.png" alt="TAYLAN TECH — Engenharia de Software e Soluções Digitais" width="100%">
     </picture>
   </a>
 </p>
