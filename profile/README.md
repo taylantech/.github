@@ -1,15 +1,16 @@
 <p align="center">
   <a href="https://taylantech.dev.br">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-      <img src="./assets/banner-light.png" alt="TAYLAN TECH — Engenharia de Software e Soluções Digitais" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+      <img src="assets/banner-light.png" alt="TAYLAN TECH — Engenharia de Software e Soluções Digitais" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://taylantech.dev.br">Website</a> ·
+  <a href="https://taylantech.dev.br/solutions">Solutions</a> ·
   <a href="https://taylantech.dev.br/products">Products</a> ·
   <a href="https://taylantech.dev.br/support">Support</a> ·
   <a href="https://taylantech.dev.br/privacy">Privacy</a>
@@ -19,13 +20,16 @@
 
 ## Engenharia que transforma. Experiências que conectam.
 
-A **TAYLAN TECH** é uma empresa de engenharia de software e soluções digitais. Desenvolvemos software, aplicativos e jogos com propósito, combinando qualidade técnica, criatividade e atenção à experiência do usuário.
+A **TAYLAN TECH** é uma empresa de engenharia de software e soluções digitais. Atuamos no desenvolvimento de aplicações web, desktop e mobile, serviços backend, integrações e jogos digitais. Combinamos engenharia, tecnologia e criatividade para construir soluções modernas, confiáveis e preparadas para evoluir.
 
 ### Áreas de atuação
 
-- **Engenharia de software** — soluções digitais com foco em qualidade, manutenção e evolução.
-- **Aplicativos** — experiências intuitivas e funcionais para dispositivos móveis.
-- **Jogos digitais** — entretenimento acessível, criatividade e diversão.
+- **Aplicações web** — sistemas corporativos, portais e plataformas digitais responsivas.
+- **Aplicações desktop** — sistemas Windows, ferramentas corporativas e aplicações WPF.
+- **Aplicações mobile** — aplicativos para Android e iOS, com foco em usabilidade.
+- **Backend e integrações** — APIs, serviços, mensageria e processamento de dados.
+- **Desenvolvimento de jogos** — jogos digitais e experiências interativas.
+- **Engenharia de software** — arquitetura, modernização, testes, automação, DevOps e engenharia assistida por IA.
 
 ### Produtos
 
@@ -37,13 +41,16 @@ Conheça nossas iniciativas no [catálogo de produtos](https://taylantech.dev.br
 
 ## Engineering that transforms. Experiences that connect.
 
-**TAYLAN TECH** is a software engineering and digital solutions company. We build purposeful software, mobile applications and games, combining technical quality, creativity and thoughtful user experiences.
+**TAYLAN TECH** is a software engineering and digital solutions company. We focus on developing web, desktop and mobile applications, backend services, system integrations, and digital games. We combine engineering, technology, and creativity to build modern, reliable solutions designed to evolve.
 
 ### What we do
 
-- **Software engineering** — digital solutions focused on quality, maintainability and evolution.
-- **Mobile applications** — intuitive and functional mobile experiences.
-- **Digital games** — accessible entertainment, creativity and fun.
+- **Web applications** — business systems, portals, and responsive digital platforms.
+- **Desktop applications** — Windows systems, business tools, and WPF applications.
+- **Mobile applications** — Android and iOS apps focused on usability.
+- **Backend and integrations** — APIs, services, messaging, and data processing.
+- **Game development** — digital games and interactive experiences.
+- **Software engineering** — architecture, modernization, testing, automation, DevOps, and AI-assisted engineering.
 
 ### Products
 
