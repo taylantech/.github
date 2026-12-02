@@ -1,35 +1,69 @@
-
-# TAYLAN TECH — Organization Profile
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-    <img alt="TAYLAN TECH" src="assets/banner-light.png" width="100%">
-  </picture>
+  <a href="https://taylantech.dev.br">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+      <img src="assets/banner-light.png" alt="TAYLAN TECH — Engenharia de Software e Soluções Digitais" width="100%">
+    </picture>
+  </a>
 </p>
 
-## Overview
+<p align="center">
+  <a href="https://taylantech.dev.br">Website</a> ·
+  <a href="https://taylantech.dev.br/products">Products</a> ·
+  <a href="https://taylantech.dev.br/support">Support</a> ·
+  <a href="https://taylantech.dev.br/privacy">Privacy</a>
+</p>
 
-This repository contains the official GitHub organization profile
-and shared institutional resources of TAYLAN TECH.
+---
 
-## Repository structure
+## Engenharia que transforma. Experiências que conectam.
 
-| Directory / File | Description |
+A **TAYLAN TECH** é uma empresa de engenharia de software e soluções digitais. Desenvolvemos software, aplicativos e jogos com propósito, combinando qualidade técnica, criatividade e atenção à experiência do usuário.
+
+### Áreas de atuação
+
+- **Engenharia de software** — soluções digitais com foco em qualidade, manutenção e evolução.
+- **Aplicativos** — experiências intuitivas e funcionais para dispositivos móveis.
+- **Jogos digitais** — entretenimento acessível, criatividade e diversão.
+
+### Produtos
+
+**[Color Sort Adventures](https://taylantech.dev.br/products/color-sort-adventures)** — jogo casual de quebra-cabeça em desenvolvimento.
+
+Conheça nossas iniciativas no [catálogo de produtos](https://taylantech.dev.br/products).
+
+---
+
+## Engineering that transforms. Experiences that connect.
+
+**TAYLAN TECH** is a software engineering and digital solutions company. We build purposeful software, mobile applications and games, combining technical quality, creativity and thoughtful user experiences.
+
+### What we do
+
+- **Software engineering** — digital solutions focused on quality, maintainability and evolution.
+- **Mobile applications** — intuitive and functional mobile experiences.
+- **Digital games** — accessible entertainment, creativity and fun.
+
+### Products
+
+**[Color Sort Adventures](https://taylantech.dev.br/products/color-sort-adventures)** — a casual puzzle game in development.
+
+Explore our initiatives in the [product catalog](https://taylantech.dev.br/products).
+
+---
+
+## Contato / Contact
+
+| Channel | Email |
 | --- | --- |
-| `profile/README.md` | Public organization profile |
-| `assets/` | Brand and visual identity resources |
-| `README.md` | Repository documentation |
+| General & Business | [contato@taylantech.dev.br](mailto:contato@taylantech.dev.br) |
+| Support | [support@taylantech.dev.br](mailto:support@taylantech.dev.br) |
+| Privacy | [privacy@taylantech.dev.br](mailto:privacy@taylantech.dev.br) |
+| Development | [dev@taylantech.dev.br](mailto:dev@taylantech.dev.br) |
 
-## Official channels
-
-- GitHub: https://github.com/taylantech
-- Website: https://taylantech.dev.br
-- Email: contato@taylantech.dev.br
-
-## Copyright
-
-© 2026 TAYLAN TECH LTDA. All rights reserved.
-
-Software Engineering & Digital Solutions.
+<p align="center">
+  <strong>TAYLAN TECH</strong><br>
+  Software Engineering &amp; Digital Solutions<br>
+  <a href="https://taylantech.dev.br">taylantech.dev.br</a>
+</p>
